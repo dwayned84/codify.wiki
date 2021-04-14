@@ -3,7 +3,7 @@
 
 https://git-scm.com/download/linux
 
-which git 
+which git\n
 git --version
 
 git config --global user.name “Your name” 
