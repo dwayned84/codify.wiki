@@ -2,6 +2,7 @@
 
 
 https://git-scm.com/download/linux
+
 which git 
 git --version
 
