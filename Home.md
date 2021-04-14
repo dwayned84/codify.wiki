@@ -22,3 +22,5 @@ if [ -f ~/.git-completion.bash]; then
 fi
 
 git init
+
+https://drive.google.com/file/d/1nRqAmS2lBP_ZZA7PEs1mMxkJNRHt7T-G/view?usp=sharing
