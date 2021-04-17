@@ -3,7 +3,7 @@
 
 https://git-scm.com/download/linux
 
-which git
+/which git
 
 git --version
 
